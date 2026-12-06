@@ -1,0 +1,45 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments & conda
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+conda/
+.conda/
+
+# Jupyter Notebook & Google Colab artifacts
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+.colab/
+
+# Streamlit & ngrok local files
+.streamlit/secrets.toml
+ngrok.yml
+
+# OS & editor files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Model weights / large build artifacts (add extensions if needed)
+*.pkl
+*.joblib
+*.h5
+*.onnx
+*.pt
+*.pth
+*.log
