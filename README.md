@@ -17,11 +17,11 @@ End-to-end statistical analysis and machine learning pipeline for **Statistical 
 
 ### Dashboard Overview
 
-![Dashboard Overview](screenshots/Dashboard_Overview.png)
+![Dashboard Overview](screenshots/Dashboard_Overview.jpg)
 
 ### Threshold Simulation
 
-![Threshold Simulation](screenshots/Threshold_Simulation.png)
+![Threshold Simulation](screenshots/Threshold_Simulation.jpg)
 
 ## Dataset
 
@@ -54,7 +54,7 @@ employee-loan-risk-modelling/
 ├── .gitignore
 ├── data/
 │   └── Cleaned_loan_data.csv
-├── notebooks/
+├── notebook/
 │   └── Loan_Approval_Model.ipynb
 └── screenshots/
     ├── Dashboard_Overview.png
@@ -65,7 +65,7 @@ employee-loan-risk-modelling/
 
 ### Running in Google Colab
 
-1. Open `notebooks/Loan_Approval_Model.ipynb` in **Google Colab**.
+1. Open `notebook/Loan_Approval_Model.ipynb` in **Google Colab**.
 2. To launch the interactive **Bank Loan Intelligence Dashboard** in the final cell:
    - Add your free [ngrok](https://ngrok.com) authtoken in Colab **Secrets** (key icon in the left sidebar) under the name `NGROK_TOKEN` and enable **Notebook access**.
    - Run all cells and open the printed `Dashboard URL`.
